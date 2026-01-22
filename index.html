@@ -3,361 +3,236 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width,initial-scale=1" />
-  <title>Juan Pablo Fuentes | SBA Representative Candidate</title>
-  <meta name="description" content="A concrete, achievable platform to integrate LL.M. & J.D. students, strengthen bar readiness, and improve career outcomes at TAMU Law." />
-
-  <!-- Social preview (optional) -->
-  <meta property="og:title" content="Juan Pablo Fuentes | SBA Representative Candidate" />
-  <meta property="og:description" content="Actions speak louder than words. A structured LL.M. platform with deliverables you can measure." />
-  <!-- If you want an OG image, upload one and set the path below -->
-  <!-- <meta property="og:image" content="https://YOUR_GITHUB_PAGES_URL/assets/banner.png" /> -->
+  <title>Juan Pablo Fuentes | SBA Representative (LL.M.)</title>
+  <meta name="description" content="A practical, measurable platform to strengthen LL.M. outcomes at TAMU Law: networking, bar readiness, career value, immigration clarity, Aggie network activation, and governance inclusion." />
 
   <style>
-    /* ==========================
-       Banner-derived palette
-       ========================== */
     :root{
-      --maroon: #A71F26;     /* dominant banner red */
-      --navy:   #0D2242;     /* dominant banner blue */
-      --ink:    #0F172A;     /* readable dark text */
-      --muted:  #475569;     /* secondary text */
-      --bg:     #F8FAFC;     /* page background */
-      --card:   #FFFFFF;     /* card background */
-      --line:   #E2E8F0;     /* borders */
-      --soft:   #EEF2F7;     /* light section background */
-      --warn:   #B45309;     /* accent */
-      --ok:     #065F46;     /* accent */
-      --shadow: 0 10px 30px rgba(2,6,23,.10);
-      --radius: 18px;
+      --maroon:#A71F26;
+      --navy:#0D2242;
+      --ink:#0F172A;
+      --muted:#475569;
+      --bg:#F8FAFC;
+      --card:#FFFFFF;
+      --line:#E2E8F0;
+      --soft:#EEF2F7;
+      --shadow:0 10px 30px rgba(2,6,23,.10);
+      --radius:18px;
+      --survey:"https://docs.google.com/forms/d/e/1FAIpQLScBrXVgcmpd2pmKy8blOSA-8r5FxTxABRB3jFcUgucjRktMew/viewform?usp=publish-editor";
+      --email:"jp.fuentes22@tamu.edu";
     }
 
-    * { box-sizing: border-box; }
-    html { scroll-behavior: smooth; }
-    body {
-      margin: 0;
-      font-family: Tahoma, system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
-      color: var(--ink);
-      background: var(--bg);
-      line-height: 1.55;
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth}
+    body{
+      margin:0;
+      font-family:Tahoma, system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+      color:var(--ink);
+      background:var(--bg);
+      line-height:1.55;
+    }
+    a{color:inherit; text-decoration:none}
+    a:hover{text-decoration:underline}
+
+    .container{width:min(1100px, calc(100% - 32px)); margin:0 auto}
+
+    /* Sticky top bar */
+    .topbar{
+      position:sticky; top:0; z-index:50;
+      background:rgba(248,250,252,.92);
+      backdrop-filter:blur(10px);
+      border-bottom:1px solid var(--line);
+    }
+    .topbar .row{
+      display:flex; align-items:center; justify-content:space-between;
+      padding:10px 0; gap:14px;
+    }
+    .brand{display:flex; align-items:center; gap:10px; font-weight:900; letter-spacing:.2px}
+    .badge{
+      width:10px; height:10px; border-radius:50%;
+      background:var(--maroon);
+      box-shadow:0 0 0 4px rgba(167,31,38,.15);
+    }
+    nav{display:flex; flex-wrap:wrap; gap:10px; justify-content:flex-end}
+    .navlink{
+      font-size:13px; color:var(--muted);
+      padding:7px 10px; border-radius:999px;
+    }
+    .navlink:hover{background:rgba(13,34,66,.07); text-decoration:none; color:var(--ink)}
+
+    /* Hero */
+    header.hero{
+      padding:22px 0 26px;
+      border-bottom:1px solid var(--line);
+      background:linear-gradient(135deg, rgba(13,34,66,.10), rgba(167,31,38,.10));
+    }
+    .hero-grid{
+      display:grid;
+      grid-template-columns: 1.05fr .95fr;
+      gap:18px;
+      align-items:center;
+    }
+    h1{
+      margin:0 0 10px;
+      font-size:clamp(26px, 3vw, 38px);
+      line-height:1.05;
+      letter-spacing:-0.3px;
+    }
+    .lead{margin:0 0 14px; color:var(--muted); font-size:15px}
+    .cta{display:flex; flex-wrap:wrap; gap:10px; margin-top:14px}
+    .btn{
+      display:inline-flex; align-items:center; justify-content:center;
+      border-radius:999px; padding:10px 14px;
+      border:1px solid var(--line);
+      background:var(--card);
+      font-weight:800; font-size:14px;
+      box-shadow:0 8px 22px rgba(2,6,23,.08);
+      cursor:pointer;
+    }
+    .btn.primary{
+      background:var(--maroon); color:#fff;
+      border-color:rgba(167,31,38,.35);
+    }
+    .btn.secondary{
+      background:var(--navy); color:#fff;
+      border-color:rgba(13,34,66,.35);
+    }
+    .btn:hover{filter:brightness(.98); text-decoration:none}
+
+    /* Image blocks (ONLY two images on this site) */
+    figure{
+      margin:0;
+      background:var(--card);
+      border:1px solid var(--line);
+      border-radius:var(--radius);
+      box-shadow:var(--shadow);
+      overflow:hidden;
+    }
+    figure img{display:block; width:100%; height:auto}
+    figcaption{
+      padding:10px 12px;
+      font-size:12.5px;
+      color:var(--muted);
+      border-top:1px solid var(--line);
+      background:linear-gradient(180deg, #fff, rgba(248,250,252,.9));
     }
 
-    a { color: inherit; text-decoration: none; }
-    a:hover { text-decoration: underline; }
+    /* Sections + cards */
+    section{padding:30px 0}
+    .section-title{
+      display:flex; align-items:baseline; justify-content:space-between; gap:16px;
+      margin-bottom:12px;
+    }
+    .section-title h2{margin:0; font-size:22px; letter-spacing:-0.2px}
+    .section-title .sub{color:var(--muted); font-size:13px; max-width:560px}
 
-    .container {
-      width: min(1100px, calc(100% - 32px));
-      margin: 0 auto;
+    .grid{
+      display:grid;
+      grid-template-columns:repeat(12, 1fr);
+      gap:14px;
     }
+    .card{
+      grid-column:span 6;
+      background:var(--card);
+      border:1px solid var(--line);
+      border-radius:var(--radius);
+      box-shadow:var(--shadow);
+      padding:14px 14px 10px;
+    }
+    .card.full{grid-column:span 12}
+    .kicker{
+      display:inline-flex; align-items:center; gap:8px;
+      font-size:12px; color:var(--muted); margin-bottom:6px;
+    }
+    .dot{
+      width:8px; height:8px; border-radius:50%;
+      background:var(--navy);
+      box-shadow:0 0 0 4px rgba(13,34,66,.12);
+    }
+    .dot.maroon{background:var(--maroon); box-shadow:0 0 0 4px rgba(167,31,38,.12)}
+    .card h3{margin:0 0 8px; font-size:18px; letter-spacing:-0.2px}
+    .card p{margin:0 0 10px; color:var(--muted); font-size:14px}
 
-    /* ==========================
-       Top banner + hero
-       ========================== */
-    .topbar {
-      position: sticky;
-      top: 0;
-      z-index: 50;
-      background: rgba(248,250,252,.92);
-      backdrop-filter: blur(10px);
-      border-bottom: 1px solid var(--line);
+    details{
+      border-top:1px solid var(--line);
+      padding-top:10px;
+      margin-top:10px;
     }
-    .topbar .row {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      padding: 10px 0;
-      gap: 14px;
+    summary{
+      list-style:none;
+      cursor:pointer;
+      font-weight:900;
+      font-size:14px;
+      display:flex;
+      align-items:center;
+      justify-content:space-between;
+      gap:10px;
+      user-select:none;
     }
-    .brand {
-      display: flex;
-      align-items: center;
-      gap: 10px;
-      font-weight: 800;
-      letter-spacing: .2px;
+    summary::-webkit-details-marker{display:none}
+    summary .chev{
+      width:26px; height:26px; border-radius:999px;
+      display:inline-flex; align-items:center; justify-content:center;
+      border:1px solid var(--line); color:var(--muted);
+      flex:0 0 auto;
     }
-    .badge {
-      width: 10px; height: 10px;
-      border-radius: 50%;
-      background: var(--maroon);
-      box-shadow: 0 0 0 4px rgba(167,31,38,.15);
-    }
+    details[open] summary .chev{transform:rotate(180deg)}
+    ul.bullets{margin:10px 0 0; padding-left:18px; font-size:14px; color:var(--ink)}
+    ul.bullets li{margin:7px 0}
 
-    nav {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 10px;
-      justify-content: flex-end;
+    .tag{
+      display:inline-flex;
+      padding:4px 8px;
+      border-radius:999px;
+      font-size:12px;
+      font-weight:900;
+      border:1px solid var(--line);
+      background:var(--soft);
+      color:var(--muted);
+      margin-right:8px;
+      white-space:nowrap;
     }
-    .navlink {
-      font-size: 13px;
-      color: var(--muted);
-      padding: 7px 10px;
-      border-radius: 999px;
-    }
-    .navlink:hover {
-      background: rgba(13,34,66,.07);
-      text-decoration: none;
-      color: var(--ink);
-    }
+    .tag.sba{background:rgba(13,34,66,.10); color:var(--navy); border-color:rgba(13,34,66,.18)}
+    .tag.admin{background:rgba(167,31,38,.10); color:var(--maroon); border-color:rgba(167,31,38,.18)}
 
-    .hero {
-      background: linear-gradient(135deg, rgba(13,34,66,.10), rgba(167,31,38,.10));
-      border-bottom: 1px solid var(--line);
-      padding: 28px 0 26px;
+    .callout{
+      border-radius:var(--radius);
+      padding:14px;
+      border:1px solid rgba(167,31,38,.25);
+      background:linear-gradient(135deg, rgba(167,31,38,.10), rgba(13,34,66,.08));
+      box-shadow:var(--shadow);
     }
-    .hero-grid {
-      display: grid;
-      grid-template-columns: 1.2fr .8fr;
-      gap: 18px;
-      align-items: center;
-    }
+    .callout h3{margin:0 0 6px}
+    .callout p{margin:0 0 10px}
 
-    /* Banner image */
-    .banner-wrap {
-      background: var(--card);
-      border: 1px solid var(--line);
-      border-radius: var(--radius);
-      box-shadow: var(--shadow);
-      overflow: hidden;
+    footer{
+      padding:22px 0;
+      border-top:1px solid var(--line);
+      color:var(--muted);
+      font-size:13px;
     }
-    .banner-wrap img {
-      display: block;
-      width: 100%;
-      height: auto;
-    }
-
-    .hero h1 {
-      margin: 0 0 10px;
-      font-size: clamp(24px, 3vw, 36px);
-      line-height: 1.1;
-      letter-spacing: -0.3px;
-    }
-    .hero p {
-      margin: 0 0 14px;
-      color: var(--muted);
-      font-size: 15px;
-    }
-    .cta {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 10px;
-      margin-top: 14px;
-    }
-    .btn {
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      gap: 10px;
-      border-radius: 999px;
-      padding: 10px 14px;
-      border: 1px solid var(--line);
-      background: var(--card);
-      font-weight: 700;
-      font-size: 14px;
-      box-shadow: 0 8px 22px rgba(2,6,23,.08);
-      cursor: pointer;
-    }
-    .btn.primary {
-      background: var(--maroon);
-      color: #fff;
-      border-color: rgba(167,31,38,.35);
-    }
-    .btn.secondary {
-      background: var(--navy);
-      color: #fff;
-      border-color: rgba(13,34,66,.35);
-    }
-    .btn:hover { filter: brightness(.98); text-decoration: none; }
-
-    .micro {
-      margin-top: 10px;
-      font-size: 12.5px;
-      color: var(--muted);
-    }
-    .micro b { color: var(--ink); }
-
-    /* ==========================
-       Sections + cards
-       ========================== */
-    section {
-      padding: 30px 0;
-    }
-    .section-title {
-      display: flex;
-      align-items: baseline;
-      justify-content: space-between;
-      gap: 16px;
-      margin-bottom: 12px;
-    }
-    .section-title h2 {
-      margin: 0;
-      font-size: 22px;
-      letter-spacing: -0.2px;
-    }
-    .section-title .sub {
-      color: var(--muted);
-      font-size: 13px;
-      max-width: 520px;
+    .foot{
+      display:flex; flex-wrap:wrap; gap:10px;
+      align-items:flex-start; justify-content:space-between;
     }
 
-    .pillars {
-      display: grid;
-      grid-template-columns: repeat(12, 1fr);
-      gap: 14px;
-    }
-    .card {
-      grid-column: span 6;
-      background: var(--card);
-      border: 1px solid var(--line);
-      border-radius: var(--radius);
-      box-shadow: var(--shadow);
-      padding: 14px 14px 10px;
-    }
-    .card.full { grid-column: span 12; }
-
-    .kicker {
-      display: inline-flex;
-      align-items: center;
-      gap: 8px;
-      font-size: 12px;
-      color: var(--muted);
-      margin-bottom: 6px;
-    }
-    .dot {
-      width: 8px; height: 8px;
-      border-radius: 50%;
-      background: var(--navy);
-      box-shadow: 0 0 0 4px rgba(13,34,66,.12);
-    }
-    .dot.maroon { background: var(--maroon); box-shadow: 0 0 0 4px rgba(167,31,38,.12); }
-
-    .card h3 {
-      margin: 0 0 8px;
-      font-size: 18px;
-      letter-spacing: -0.2px;
-    }
-
-    .card p {
-      margin: 0 0 10px;
-      color: var(--muted);
-      font-size: 14px;
-    }
-
-    /* Accordion */
-    details {
-      border-top: 1px solid var(--line);
-      padding-top: 10px;
-      margin-top: 10px;
-    }
-    summary {
-      list-style: none;
-      cursor: pointer;
-      font-weight: 800;
-      font-size: 14px;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 10px;
-      user-select: none;
-    }
-    summary::-webkit-details-marker { display: none; }
-    summary .chev {
-      width: 26px; height: 26px;
-      border-radius: 999px;
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      border: 1px solid var(--line);
-      color: var(--muted);
-      flex: 0 0 auto;
-    }
-    details[open] summary .chev { transform: rotate(180deg); }
-
-    .bullets {
-      margin: 10px 0 0;
-      padding-left: 18px;
-      color: var(--ink);
-      font-size: 14px;
-    }
-    .bullets li { margin: 7px 0; }
-    .tag {
-      display: inline-flex;
-      padding: 4px 8px;
-      border-radius: 999px;
-      font-size: 12px;
-      font-weight: 800;
-      border: 1px solid var(--line);
-      background: var(--soft);
-      color: var(--muted);
-      margin-right: 8px;
-    }
-    .tag.sba { background: rgba(13,34,66,.10); color: var(--navy); border-color: rgba(13,34,66,.18); }
-    .tag.admin { background: rgba(167,31,38,.10); color: var(--maroon); border-color: rgba(167,31,38,.18); }
-
-    .media {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 14px;
-      margin-top: 14px;
-    }
-    .media img{
-      width: 100%;
-      height: 220px;
-      object-fit: cover;
-      border-radius: var(--radius);
-      border: 1px solid var(--line);
-      box-shadow: var(--shadow);
-      background: #fff;
-    }
-
-    .callout {
-      border-radius: var(--radius);
-      padding: 14px;
-      border: 1px solid rgba(167,31,38,.25);
-      background: linear-gradient(135deg, rgba(167,31,38,.10), rgba(13,34,66,.08));
-      box-shadow: var(--shadow);
-    }
-    .callout h3 { margin: 0 0 6px; }
-    .callout p { margin: 0 0 10px; }
-
-    footer {
-      padding: 26px 0;
-      border-top: 1px solid var(--line);
-      color: var(--muted);
-      font-size: 13px;
-    }
-    .footgrid {
-      display: grid;
-      grid-template-columns: 1.2fr .8fr;
-      gap: 14px;
-      align-items: start;
-    }
-    .refs a { color: var(--navy); }
-
-    /* Responsive */
     @media (max-width: 900px){
-      .hero-grid { grid-template-columns: 1fr; }
-      .card { grid-column: span 12; }
-      .media { grid-template-columns: 1fr; }
-      nav { justify-content: flex-start; }
-      .footgrid { grid-template-columns: 1fr; }
+      .hero-grid{grid-template-columns:1fr}
+      .card{grid-column:span 12}
+      nav{justify-content:flex-start}
     }
   </style>
 </head>
 
 <body>
-
-  <!-- ==========================
-       Sticky Navigation
-       ========================== -->
   <div class="topbar">
     <div class="container">
       <div class="row">
         <div class="brand">
           <span class="badge"></span>
-          <span>Juan Pablo Fuentes — SBA Representative Candidate</span>
+          <span>Vote No.1 — Juan Pablo Fuentes (LL.M.)</span>
         </div>
         <nav aria-label="Primary">
-          <a class="navlink" href="#about">About</a>
           <a class="navlink" href="#platform">Platform</a>
           <a class="navlink" href="#survey">Survey</a>
           <a class="navlink" href="#contact">Contact</a>
@@ -366,336 +241,227 @@
     </div>
   </div>
 
-  <!-- ==========================
-       Hero
-       ========================== -->
   <header class="hero" id="top">
     <div class="container">
       <div class="hero-grid">
         <div>
           <h1>Actions Speak Louder Than Words</h1>
-          <p>
-            A campaign platform built for reality: measurable deliverables, fast wins this semester,
-            and smart pressure on the administration where only the administration can act.
+          <p class="lead">
+            LL.M. students are here for one year. The platform below is built around measurable deliverables that improve
+            networking, bar readiness, career outcomes, and full representation in SBA decisions.
           </p>
           <div class="cta">
-            <a class="btn primary" href="#platform">View the Full Platform</a>
-            <a class="btn secondary" href="#survey">Students Heard: Fill the Survey</a>
-          </div>
-          <div class="micro">
-            <b>Core promise:</b> LL.M. students pay for a one-year program. We will stop leaving value on the table.
+            <a class="btn primary" href="#platform">View the Platform</a>
+            <a class="btn secondary" href="https://docs.google.com/forms/d/e/1FAIpQLScBrXVgcmpd2pmKy8blOSA-8r5FxTxABRB3jFcUgucjRktMew/viewform?usp=publish-editor" target="_blank" rel="noopener">Fill the Survey</a>
           </div>
         </div>
 
-        <!-- Your banner: upload to assets/banner.png -->
-        <div class="banner-wrap" aria-label="Campaign banner">
-          <img src="assets/banner.png" alt="Campaign banner: Vote No.1 Juan Pablo Fuentes" />
-        </div>
+        <!-- IMAGE 1 of 2: Fort Worth skyline -->
+        <figure aria-label="Fort Worth Skyline">
+          <img
+            src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/8a/FW_Night.JPG/1280px-FW_Night.JPG"
+            alt="Fort Worth skyline at night"
+            loading="lazy"
+          />
+          <figcaption>Fort Worth at night — building an LL.M. community that wins in Texas.</figcaption>
+        </figure>
       </div>
     </div>
   </header>
 
-  <!-- ==========================
-       About
-       ========================== -->
-  <section id="about">
-    <div class="container">
-      <div class="section-title">
-        <h2>About the Candidate</h2>
-        <div class="sub">What you can expect: disciplined execution, fewer slogans, more delivery.</div>
-      </div>
-
-      <div class="card full">
-        <div class="kicker"><span class="dot maroon"></span>Short version</div>
-        <p>
-          I’m a licensed Colombian attorney with a Master’s in Taxation and an IRS Enrolled Agent credential, currently pursuing my LL.M. at Texas A&amp;M.
-          I’m running to make LL.M. outcomes visible, repeatable, and competitive — not “hope-based.”
-        </p>
-        <p>
-          This platform focuses on what we can actually implement through (i) SBA initiatives and (ii) targeted, realistic asks to the law school administration.
-        </p>
-      </div>
-
-      <div class="media" aria-label="Supporting images">
-        <!-- Real photos (external, stable). You can replace with your own uploaded images later. -->
-        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0b/Legal_Gavel_%26_Open_Law_Book_%2827905720280%29.jpg/960px-Legal_Gavel_%26_Open_Law_Book_%2827905720280%29.jpg"
-             alt="Gavel and law book (symbolic legal image)" />
-        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/44/Fort_Worth_Skyline_at_Night.jpg/1024px-Fort_Worth_Skyline_at_Night.jpg"
-             alt="Fort Worth skyline at night" />
-      </div>
-      <p class="micro">Tip: you can replace the images above by uploading your own photos into <b>assets/</b> and changing the <code>src</code> paths.</p>
-    </div>
-  </section>
-
-  <!-- ==========================
-       Platform (the anchor you already use)
-       ========================== -->
   <section id="platform">
     <div class="container">
       <div class="section-title">
-        <h2>My Platform (Pillars + Deliverables)</h2>
-        <div class="sub">Each pillar states what we can do through SBA now, and what we must demand from administration.</div>
+        <h2>Platform Pillars</h2>
+        <div class="sub">Each pillar distinguishes what can be executed through SBA vs. what requires administrative action.</div>
       </div>
 
-      <div class="pillars">
+      <div class="grid">
 
-        <!-- 1) Networking -->
         <div class="card">
           <div class="kicker"><span class="dot"></span>Pillar 1</div>
           <h3>Networking &amp; LL.M.–J.D. Integration</h3>
-          <p>LL.M. isolation is not “culture.” It’s an absence of structure. We will build structure.</p>
-
+          <p>Networking should not depend on luck. It must be engineered.</p>
           <details>
-            <summary>What changes (and how we deliver) <span class="chev">▾</span></summary>
+            <summary>Deliverables <span class="chev">▾</span></summary>
             <ul class="bullets">
-              <li><span class="tag sba">SBA</span><b>LL.M.–J.D. Mentor Pairing</b>: opt-in matching + monthly required touchpoints (coffee, class-shadow, 1 event).</li>
-              <li><span class="tag sba">SBA</span><b>Speed Networking Nights</b>: 5–7 minute rotations (JD↔LLM) + informal mixer; repeat every 6 weeks.</li>
-              <li><span class="tag sba">SBA</span><b>Global Expertise Registry</b>: searchable directory of countries/languages/practice areas for JDs + clinics + faculty.</li>
-              <li><span class="tag admin">ADMIN</span><b>Career fair lane for LL.M.</b>: allocate a dedicated “international / cross-border” lane + invite firms who actually take these profiles.</li>
-              <li><b>Metric:</b> participation rate + number of JD↔LLM mentor pairs + event attendance + registry usage.</li>
+              <li><span class="tag sba">SBA</span>LL.M.–J.D. mentor pairing with monthly touchpoints and tracked participation.</li>
+              <li><span class="tag sba">SBA</span>Speed-networking mixers every 6 weeks (structured rotations + follow-up matching).</li>
+              <li><span class="tag sba">SBA</span>Global Expertise Registry (countries/languages/practice areas) available to students and clinics.</li>
+              <li><span class="tag admin">ADMIN</span>Career-fair lane for international/cross-border profiles and employers who actually interview them.</li>
             </ul>
           </details>
         </div>
 
-        <!-- 2) Bar -->
         <div class="card">
           <div class="kicker"><span class="dot maroon"></span>Pillar 2</div>
-          <h3>Bar Exam Readiness &amp; Proof</h3>
-          <p>LL.M. students don’t need motivation; they need a known path. We will publish one.</p>
-
+          <h3>Bar Readiness &amp; a Known Path</h3>
+          <p>LL.M. bar success must be repeatable, not “mystery-based.”</p>
           <details>
-            <summary>Bar pathway, mapped and repeatable <span class="chev">▾</span></summary>
+            <summary>Deliverables <span class="chev">▾</span></summary>
             <ul class="bullets">
-              <li><span class="tag sba">SBA</span><b>Bar Map</b>: a TAMU-specific checklist for foreign-trained candidates (course planning, MPRE, timelines, resources).</li>
-              <li><span class="tag sba">SBA</span><b>Bar Mentors</b>: alumni &amp; past test-takers office hours; weekly “practice accountability” groups.</li>
-              <li><span class="tag admin">ADMIN</span><b>Bar-Skills Workshop</b>: weekly essay/MBE/skills sessions modeled on bar-track programs; integrate early practice.</li>
-              <li><b>Metric:</b> number of participating students + a yearly anonymous outcomes report (what prep, what worked, pass/fail if students consent).</li>
+              <li><span class="tag sba">SBA</span>Texas bar roadmap for foreign-trained candidates: timeline, course planning, MPRE, and resources.</li>
+              <li><span class="tag sba">SBA</span>Weekly accountability groups for practice essays and MBE-style questions.</li>
+              <li><span class="tag admin">ADMIN</span>LL.M. bar-skills series during the academic year (practice built into the schedule).</li>
+              <li><span class="tag admin">ADMIN</span>Annual anonymized outcomes report (what prep worked, what students would do differently).</li>
             </ul>
-            <p class="micro">
-              The bar exam is evolving (NextGen UBE debuts July 2026). Our approach prioritizes skills + practice early, not last-minute panic.
-            </p>
           </details>
         </div>
 
-        <!-- 3) Brand -->
         <div class="card">
           <div class="kicker"><span class="dot"></span>Pillar 3</div>
           <h3>Professional Brand &amp; Employer Value</h3>
-          <p>We stop selling LL.M. as “junior JD.” We sell it as cross-border leverage.</p>
-
+          <p>Stop framing LL.M. students as “junior JDs.” Start framing them as cross-border assets.</p>
           <details>
-            <summary>How we change employer perception <span class="chev">▾</span></summary>
+            <summary>Deliverables <span class="chev">▾</span></summary>
             <ul class="bullets">
-              <li><span class="tag sba">SBA</span><b>Global Lawyer Badge</b>: student-built credential (language + jurisdiction + track focus) showcased on LinkedIn.</li>
-              <li><span class="tag sba">SBA</span><b>Evidence-based storytelling</b>: resume bullets that translate foreign practice into U.S. value (client outcomes, compliance, deals, investigations).</li>
-              <li><span class="tag admin">ADMIN</span><b>Employer roundtable</b>: DFW/Texas firms + in-house counsel explain what would make them hire foreign-trained lawyers.</li>
-              <li><b>Metric:</b> employer attendance + number of LL.M. interviews gained post-roundtable + LinkedIn profile improvements.</li>
+              <li><span class="tag sba">SBA</span>Employer-ready resume &amp; LinkedIn templates tailored to foreign-trained experience.</li>
+              <li><span class="tag sba">SBA</span>Texas-focused employer roundtables: what firms want, how they evaluate LL.M. candidates, and what gets interviews.</li>
+              <li><span class="tag admin">ADMIN</span>Structured access to DFW/Texas employers with cross-border practices and in-house needs.</li>
             </ul>
           </details>
         </div>
 
-        <!-- 4) Interviews -->
+        <!-- IMAGE 2 of 2: Trending fields chart (local file) -->
         <div class="card">
-          <div class="kicker"><span class="dot maroon"></span>Pillar 4</div>
-          <h3>Interview Prep That Actually Fits LL.M.</h3>
-          <p>Generic career coaching misses LL.M. reality (visa, translation of experience, cultural cues).</p>
+          <div class="kicker"><span class="dot maroon"></span>Data Snapshot</div>
+          <h3>Trending Practice Areas for LL.M. Graduates</h3>
+          <p>LL.M. value becomes obvious when it is connected to real market demand.</p>
+          <figure>
+            <img src="assets/trending_fields.png" alt="Chart showing trending practice areas for LL.M. graduates" loading="lazy" />
+            <figcaption>Demand signals that can shape course selection, networking targets, and employer outreach.</figcaption>
+          </figure>
+        </div>
 
+        <div class="card">
+          <div class="kicker"><span class="dot"></span>Pillar 4</div>
+          <h3>Interview Prep That Fits LL.M. Reality</h3>
+          <p>Generic interview prep misses visa questions, translation of experience, and U.S. law-firm expectations.</p>
           <details>
-            <summary>LL.M.-specific interview training <span class="chev">▾</span></summary>
+            <summary>Deliverables <span class="chev">▾</span></summary>
             <ul class="bullets">
-              <li><span class="tag sba">SBA</span><b>Mock Interview Bank</b>: curated questions LL.M. candidates actually get (visa, “why LL.M.,” practice differences).</li>
-              <li><span class="tag sba">SBA</span><b>Recorded practice</b>: opt-in sessions where students can review answers with peers/alumni.</li>
-              <li><span class="tag admin">ADMIN</span><b>Alumni interviewer panel</b>: bring in alumni who have hired or supervised foreign-trained lawyers.</li>
-              <li><b>Metric:</b> mock interview participation + self-rated confidence before/after + interview conversion rates.</li>
+              <li><span class="tag sba">SBA</span>LL.M. mock interview bank with actual question patterns (visa, “why LL.M.”, practice differences).</li>
+              <li><span class="tag sba">SBA</span>Recorded mock interviews with structured feedback and improvement rubrics.</li>
+              <li><span class="tag admin">ADMIN</span>Alumni-led interview clinics with attorneys who supervise and hire.</li>
             </ul>
           </details>
         </div>
 
-        <!-- 5) Immigration -->
         <div class="card">
-          <div class="kicker"><span class="dot"></span>Pillar 5</div>
+          <div class="kicker"><span class="dot maroon"></span>Pillar 5</div>
           <h3>Immigration &amp; Work Authorization Clarity</h3>
-          <p>Confusion kills opportunities. We will publish a single clear playbook (CPT/OPT/timelines).</p>
-
+          <p>Confusion causes missed deadlines and missed opportunities. We need one clear playbook.</p>
           <details>
-            <summary>Clear rules, clear timelines <span class="chev">▾</span></summary>
+            <summary>Deliverables <span class="chev">▾</span></summary>
             <ul class="bullets">
-              <li><span class="tag sba">SBA</span><b>Immigration FAQ page</b>: “What can I do this semester?” + “What can I do after graduation?” explained in plain English.</li>
-              <li><span class="tag admin">ADMIN</span><b>Joint workshops</b>: career services + international office + guest immigration attorney each semester.</li>
-              <li><b>Metric:</b> reduced last-minute CPT/OPT errors + higher internship uptake.</li>
+              <li><span class="tag sba">SBA</span>Single LL.M. immigration guide: CPT/OPT basics, timelines, and employer conversations.</li>
+              <li><span class="tag admin">ADMIN</span>Joint semester workshops with international office + career services + guest immigration counsel.</li>
             </ul>
           </details>
         </div>
 
-        <!-- 6) Aggie network -->
         <div class="card">
-          <div class="kicker"><span class="dot maroon"></span>Pillar 6</div>
+          <div class="kicker"><span class="dot"></span>Pillar 6</div>
           <h3>Aggie Network Activation for LL.M.</h3>
-          <p>The network exists. The problem is access and routing. We will build routing.</p>
-
+          <p>The network exists. The gap is access and routing — we will build routing.</p>
           <details>
-            <summary>Turning alumni into a pipeline <span class="chev">▾</span></summary>
+            <summary>Deliverables <span class="chev">▾</span></summary>
             <ul class="bullets">
-              <li><span class="tag sba">SBA</span><b>“Aggie Introductions” program</b>: curated monthly intros to alumni in target markets (DFW, Houston, Austin).</li>
-              <li><span class="tag sba">SBA</span><b>Sector nights</b>: in-house counsel night, immigration night, tax night, energy night.</li>
-              <li><span class="tag admin">ADMIN</span><b>Alumni sponsorship list</b>: identify alumni/companies with history of hiring international candidates.</li>
-              <li><b>Metric:</b> number of alumni meetings + referrals + internships sourced via alumni route.</li>
+              <li><span class="tag sba">SBA</span>Monthly “Aggie Introductions” program: curated alumni conversations in Texas markets.</li>
+              <li><span class="tag sba">SBA</span>Sector nights (in-house, energy, tax, immigration, compliance) driven by employer demand.</li>
+              <li><span class="tag admin">ADMIN</span>Identify alumni/employers with a history of interviewing international candidates.</li>
             </ul>
           </details>
         </div>
 
-        <!-- 7) Specialization -->
         <div class="card">
-          <div class="kicker"><span class="dot"></span>Pillar 7</div>
+          <div class="kicker"><span class="dot maroon"></span>Pillar 7</div>
           <h3>Specialization Signal (Even in a General LL.M.)</h3>
-          <p>If employers can’t read your focus in 7 seconds, you don’t have a focus.</p>
-
+          <p>If employers cannot read your focus in 10 seconds, you do not have a focus.</p>
           <details>
-            <summary>How we build credible focus <span class="chev">▾</span></summary>
+            <summary>Deliverables <span class="chev">▾</span></summary>
             <ul class="bullets">
-              <li><span class="tag sba">SBA</span><b>Track templates</b>: pre-built course maps for “Business/Compliance,” “Litigation/Bar,” “IP/Tech,” etc.</li>
-              <li><span class="tag admin">ADMIN</span><b>Micro-credentials</b>: short certificate modules (e.g., compliance basics, data privacy, transaction drafting).</li>
-              <li><span class="tag admin">ADMIN</span><b>Dual-degree transparency</b>: clear pathways for those who want deeper U.S. credentialing.</li>
-              <li><b>Metric:</b> % of LL.M. students completing a defined track + employer feedback on clarity.</li>
+              <li><span class="tag sba">SBA</span>Pre-built course maps for Texas-relevant tracks (business/compliance, litigation/bar, tech/privacy).</li>
+              <li><span class="tag admin">ADMIN</span>Micro-credentials or certificates that signal competence to employers.</li>
             </ul>
           </details>
         </div>
 
-        <!-- 8) Governance voting power -->
         <div class="card">
-          <div class="kicker"><span class="dot maroon"></span>New Pillar</div>
+          <div class="kicker"><span class="dot"></span>New Proposal</div>
           <h3>LL.M. Representatives Must Have a Vote</h3>
           <p>Representation without voting power is symbolic. LL.M. reps should vote on procedural and substantive SBA matters.</p>
-
           <details>
-            <summary>What we will push (and the path to get it) <span class="chev">▾</span></summary>
+            <summary>Deliverables <span class="chev">▾</span></summary>
             <ul class="bullets">
-              <li><span class="tag sba">SBA</span><b>Bylaw amendment proposal</b>: grant LL.M. reps full voting rights in SBA meetings (procedural + substantive).</li>
-              <li><span class="tag sba">SBA</span><b>Transparency</b>: publish meeting minutes with vote records (so students see who supports equal inclusion).</li>
-              <li><span class="tag admin">ADMIN</span><b>Formal recognition</b>: request the Dean’s office endorse equal voting rights as an integration commitment.</li>
-              <li><b>Metric:</b> amendment introduced, seconded, voted; if blocked, publish who blocked it and why (politics is accountability).</li>
+              <li><span class="tag sba">SBA</span>Bylaw amendment to grant LL.M. representatives full voting rights.</li>
+              <li><span class="tag sba">SBA</span>Publish meeting outcomes and vote records to ensure accountability.</li>
+              <li><span class="tag admin">ADMIN</span>Request formal endorsement of equal voting rights as an integration commitment.</li>
             </ul>
           </details>
         </div>
 
-        <!-- 9) Survey / Students heard -->
         <div class="card full" id="survey">
           <div class="callout">
-            <div class="kicker"><span class="dot"></span>Final Pillar</div>
+            <div class="kicker"><span class="dot maroon"></span>Final Pillar</div>
             <h3>Students heard: your proposals count — please fill the survey</h3>
             <p>
-              If you want results, we need data. Your input sets priorities, builds leverage in meetings, and forces action.
-              This survey is the enforcement mechanism: we will publish aggregate results and use them as the mandate in SBA/administration discussions.
+              Your input sets priorities and creates leverage for action. I will publish the aggregate results and use them
+              as the mandate in SBA and administrative discussions.
             </p>
             <div class="cta">
-              <a class="btn primary" href="PASTE_SURVEY_LINK_HERE" target="_blank" rel="noopener">Fill the Survey</a>
-              <a class="btn" href="#contact">Send Ideas Directly</a>
+              <a class="btn primary" href="https://docs.google.com/forms/d/e/1FAIpQLScBrXVgcmpd2pmKy8blOSA-8r5FxTxABRB3jFcUgucjRktMew/viewform?usp=publish-editor" target="_blank" rel="noopener">Fill the Survey</a>
+              <a class="btn secondary" href="#contact">Email Me</a>
             </div>
-
-            <!-- Optional: embed a Google Form (uncomment and paste the embed link)
-            <div style="margin-top:14px;">
-              <iframe src="PASTE_GOOGLE_FORM_EMBED_LINK_HERE" width="100%" height="900" frameborder="0">Loading…</iframe>
-            </div>
-            -->
           </div>
         </div>
 
       </div>
-
-      <p class="micro">
-        <b>Bottom line:</b> Every pillar includes a delivery path and a measurable output. If it can’t be measured, it’s just marketing.
-      </p>
-
     </div>
   </section>
 
-  <!-- ==========================
-       Contact
-       ========================== -->
   <section id="contact">
     <div class="container">
       <div class="section-title">
         <h2>Contact</h2>
-        <div class="sub">If you want a feature, a fix, or a fight worth taking to SBA/administration — tell me.</div>
+        <div class="sub">Questions, ideas, or specific problems you want addressed — email me.</div>
       </div>
 
-      <div class="pillars">
-        <div class="card">
-          <div class="kicker"><span class="dot maroon"></span>Direct</div>
-          <h3>Message Me</h3>
-          <p>Replace placeholders below with your real links.</p>
-          <ul class="bullets">
-            <li><b>Email:</b> <a href="mailto:YOUR_EMAIL@tamu.edu">YOUR_EMAIL@tamu.edu</a></li>
-            <li><b>LinkedIn:</b> <a href="PASTE_LINKEDIN_URL_HERE" target="_blank" rel="noopener">PASTE_LINKEDIN_URL_HERE</a></li>
-          </ul>
-        </div>
-
-        <div class="card">
-          <div class="kicker"><span class="dot"></span>Campaign</div>
-          <h3>Share the Platform</h3>
-          <p>Post the site URL in group chats and class forums. This is how we build mandate.</p>
-          <div class="cta">
-            <a class="btn secondary" href="#platform">Back to Platform</a>
-            <a class="btn" href="#top">Top</a>
-          </div>
-        </div>
+      <div class="card full">
+        <div class="kicker"><span class="dot"></span>Email</div>
+        <h3><a href="mailto:jp.fuentes22@tamu.edu">jp.fuentes22@tamu.edu</a></h3>
+        <p>I read every message. If it is actionable, it goes into the platform execution list.</p>
       </div>
-
-      <div class="card full" style="margin-top:14px;">
-        <div class="kicker"><span class="dot"></span>Why these ideas are proven (external references)</div>
-        <p class="micro">
-          These links are included to show that the proposals are not theoretical — other serious schools operationalize them:
-        </p>
-        <ul class="bullets refs">
-          <li>Case Western: JD students serve as mentors for LL.M. students (integration + events). <a href="https://case.edu/law/student-life/international-students" target="_blank" rel="noopener">Source</a></li>
-          <li>Loyola (LA): “Bar Prep 360” weekly structure (Friday practice tied to weekly topics). <a href="https://www.lls.edu/llm/bartrackllm/" target="_blank" rel="noopener">Source</a></li>
-          <li>NYU: ISIP is a major LL.M. recruiting program hosted at NYU. <a href="https://www.law.nyu.edu/isip" target="_blank" rel="noopener">Source</a></li>
-          <li>Cornell: LL.M. career advising references ISIP + structured employer access. <a href="https://www.lawschool.cornell.edu/careers/career-services-for-students/ll-m-career-advising/" target="_blank" rel="noopener">Source</a></li>
-          <li>Harvard (international students): CPT/OPT guidance pages (timelines + rules). <a href="https://hls.harvard.edu/ocs/getting-started-with-ocs/information-for-international-students/" target="_blank" rel="noopener">Source</a></li>
-          <li>NCBE: NextGen UBE launches July 2026 (skills-based). <a href="https://www.ncbex.org/exams/nextgen" target="_blank" rel="noopener">Source</a></li>
-          <li>Texas BLE: applicant resources and requirements (official). <a href="https://ble.texas.gov/" target="_blank" rel="noopener">Source</a></li>
-        </ul>
-      </div>
-
     </div>
   </section>
 
   <footer>
     <div class="container">
-      <div class="footgrid">
-        <div>
-          <b>Juan Pablo Fuentes — SBA Representative Candidate</b><br/>
-          <span>Built for TAMU Law LL.M. outcomes. Not vibes.</span>
-        </div>
-        <div style="text-align:right;">
-          <span>© 2026 Committee to Elect Juan Pablo Fuentes.</span><br/>
-          <span>“Helping others keep creating success.”</span>
-        </div>
+      <div class="foot">
+        <div><b>Juan Pablo Fuentes</b> — SBA Representative Candidate (LL.M.)</div>
+        <div>© 2026</div>
       </div>
     </div>
   </footer>
 
   <script>
-    // Optional: highlight the current nav link based on scroll position (lightweight)
-    const links = [...document.querySelectorAll('.navlink')];
-    const sections = links
-      .map(a => document.querySelector(a.getAttribute('href')))
-      .filter(Boolean);
+    // Light nav highlight
+    const links = [...document.querySelectorAll(".navlink")];
+    const sections = links.map(a => document.querySelector(a.getAttribute("href"))).filter(Boolean);
 
-    const setActive = () => {
+    function setActive(){
       const y = window.scrollY + 120;
-      let activeId = null;
-      for (const s of sections) {
-        if (s.offsetTop <= y) activeId = '#' + s.id;
-      }
+      let active = null;
+      for (const s of sections) if (s.offsetTop <= y) active = "#" + s.id;
+
       links.forEach(a => {
-        const isActive = a.getAttribute('href') === activeId;
-        a.style.background = isActive ? 'rgba(167,31,38,.12)' : '';
-        a.style.color = isActive ? 'var(--maroon)' : '';
-        a.style.textDecoration = 'none';
+        const on = a.getAttribute("href") === active;
+        a.style.background = on ? "rgba(167,31,38,.12)" : "";
+        a.style.color = on ? "var(--maroon)" : "";
+        a.style.textDecoration = "none";
       });
-    };
-    window.addEventListener('scroll', setActive, { passive: true });
+    }
+    window.addEventListener("scroll", setActive, { passive: true });
     setActive();
   </script>
 </body>
